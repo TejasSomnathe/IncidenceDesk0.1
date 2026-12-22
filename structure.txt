@@ -1,0 +1,22 @@
+# Initialize Project Structure
+
+## Server
+- server/src/config
+- server/src/models
+- server/src/routes
+- server/src/controllers
+- server/src/services
+- server/src/middleware
+- server/src/utils
+- server/scripts
+- server/tests
+
+## Client
+- client/src/api
+- client/src/components/common
+- client/src/components/layout
+- client/src/components/dashboard
+- client/src/context
+- client/src/hooks
+- client/src/pages
+- client/src/styles
