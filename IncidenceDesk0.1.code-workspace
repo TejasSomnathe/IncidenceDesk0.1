@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"name": "IncidenceDesk0.1",
+			"path": "."
+		},
+		{
+			"name": "server",
+			"path": "../incidentdesk-pro/server"
+		},
+		{
+			"name": "docs",
+			"path": "../incidentdesk-pro/docs"
+		},
+		{
+			"name": "screenshots",
+			"path": "../incidentdesk-pro/screenshots"
+		},
+		{
+			"name": "client",
+			"path": "../incidentdesk-pro/client"
+		}
+	],
+	"settings": {}
+}
